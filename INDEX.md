@@ -1,11 +1,11 @@
 # Índice maestro — PDS / Polietilenos del Sur
 
-Checkpoint 21 dic 2026 23:40 CST. Copia fiel; CSRF redactado en capturas.
+Recap/checkpoint 21 dic 2026 23:46 CST. Copia fiel; CSRF redactado en capturas.
 
 | Ruta | Bytes | SHA-256 (12) |
 |---|---:|---|
 | `.gitignore` | 298 | `aa5133b3c355` |
-| `README.md` | 3521 | `39c27c054257` |
+| `README.md` | 3910 | `ecd5a0f0eb6f` |
 | `capturas-sitio-original/categoria.html` | 25426 | `7b93eeecba2e` |
 | `capturas-sitio-original/contacto.html` | 28522 | `322c4d56091b` |
 | `capturas-sitio-original/home.html` | 28595 | `adf1eb67334b` |
@@ -43,11 +43,15 @@ Checkpoint 21 dic 2026 23:40 CST. Copia fiel; CSRF redactado en capturas.
 | `docs/05-kaizen-shl-devlog/devlog.md` | 69718 | `8b1c7861fa07` |
 | `docs/05-kaizen-shl-devlog/kaizen-p-21dic.md` | 28369 | `234305961709` |
 | `historia/ARTEFACTOS.md` | 1996 | `b701e99453a1` |
+| `historia/CHECKLIST-LITERAL-PEDIDOS-CHRIS.md` | 9115 | `50d4bcdab1ca` |
 | `historia/CHECKPOINT-2026-12-21-2340.md` | 4521 | `5a0b669ff5f3` |
 | `historia/CRONOLOGIA.md` | 5292 | `b419c5d31b5a` |
 | `historia/DECISIONES-Y-GATES.md` | 2293 | `e612f23137e8` |
+| `historia/KAIZEN-P01-P08-FORMATO-COMPLETO.md` | 8281 | `26b976e05dff` |
+| `historia/LOGS-REFS-Y-GAP-REPO.md` | 4477 | `92d43de194f9` |
+| `historia/RECAP-MAX-VERBOSE-2026-12-21-2346.md` | 9414 | `6214c092c7ca` |
 | `historia/REFS-LINKS.md` | 24360 | `fd72e3102f79` |
-| `historia/TANDAS-SHL-KAIZEN.md` | 3070 | `c8d7eda14b8c` |
+| `historia/TANDAS-SHL-KAIZEN.md` | 3356 | `b13ecff8fcc8` |
 
 ## No incluido
 - 648 JPG ~38MB: snapshot UTF-8 ≤16MiB sin binarios; manifiesto en data/.

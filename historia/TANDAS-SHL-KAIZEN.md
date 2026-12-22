@@ -34,3 +34,6 @@ Método (regla de Chris): cada tanda lleva fila P-xx con qué pidió literal, qu
 - Extract sin load no es ETL. Ref/link/cantidad/monto visibles en cada ficha o no cuenta.
 - Escueto = chambón: densidad Decatur/Casa Torres SaaS desde primera vista en ops.
 - Versiones conservadas con id; nunca encimar. Un solo frente por mensaje/hilo. Todo aparte: website / ops interno / público.
+- P-12b ops: búsqueda acentos, duplicado, overflow 2,000 chars, ETL montos inventados → corregidos probe.
+- Regresión 23:12/23:21 hero/ClaudIA/clicks → fix tap probe 23:39, gate Chris, pausa build.
+- Recap/checklist/kaizen P01-P08/logs-refs 23:46: solo documentación, push repo.

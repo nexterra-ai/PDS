@@ -35,3 +35,7 @@ Síndrome DiagnosticaDoc: «Autoridad fabril silenciosa: décadas fabricando lo 
 - `docs/01…05` — documentos originales por frente. `data/` — CSV master y manifiesto de imágenes. `capturas-sitio-original/` — HTML crudo del sitio original (CSRF redactado).
 
 - `historia/CHECKPOINT-2026-12-21-2340.md` — pausa, bug clicks causa/solución, checklist pedidos, tokens, gate.
+- `historia/RECAP-MAX-VERBOSE-2026-12-21-2346.md` — recap completo pedido/va/falta, por qué se apendejó, bug clicks.
+- `historia/CHECKLIST-LITERAL-PEDIDOS-CHRIS.md` — checklist por literal con evidencia/gate.
+- `historia/KAIZEN-P01-P08-FORMATO-COMPLETO.md` — P-01→P-08 formato completo retroactivo.
+- `historia/LOGS-REFS-Y-GAP-REPO.md` — logs/refs medidos y gap repo/producto.
