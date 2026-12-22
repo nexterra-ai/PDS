@@ -1,60 +1,66 @@
-# Índice maestro — PDS / Polietilenos del Sur
+# INDEX — repo PDS
 
-Recap/checkpoint 21 dic 2026 23:46 CST. Copia fiel; CSRF redactado en capturas.
+Regenerado 22 dic 2026. Bytes y SHA-256 por archivo.
 
-| Ruta | Bytes | SHA-256 (12) |
-|---|---:|---|
-| `.gitignore` | 298 | `aa5133b3c355` |
-| `README.md` | 3910 | `ecd5a0f0eb6f` |
-| `capturas-sitio-original/categoria.html` | 25426 | `7b93eeecba2e` |
-| `capturas-sitio-original/contacto.html` | 28522 | `322c4d56091b` |
-| `capturas-sitio-original/home.html` | 28595 | `adf1eb67334b` |
-| `capturas-sitio-original/productos.html` | 47095 | `490bbf6ef2bf` |
-| `data/imagenes-manifiesto.csv` | 94019 | `14db0ba3a350` |
-| `data/top-500-polietilenos-csv-master.csv` | 379011 | `1b45aac3770f` |
-| `docs/01-diagnostico-consejos/auditoria-menu-triple-consejo.md` | 22782 | `0f63e15ad668` |
-| `docs/01-diagnostico-consejos/canonical-facts.md` | 9782 | `099987970463` |
-| `docs/01-diagnostico-consejos/consejo-1-diseno-ux-marca-auditoria-v1.md` | 17472 | `8a018a5693bd` |
-| `docs/01-diagnostico-consejos/consejo-2-ingenieria-ecommerce-seo.md` | 28905 | `6652f49de48e` |
-| `docs/01-diagnostico-consejos/consejo-3-comercial-contenido-expansion.md` | 33029 | `b30ea6244050` |
-| `docs/01-diagnostico-consejos/debate-consejo-1.md` | 68245 | `07758ded3e53` |
-| `docs/01-diagnostico-consejos/debate-consejo-2.md` | 78432 | `1b4bef6108b7` |
-| `docs/01-diagnostico-consejos/debate-consejo-3.md` | 33732 | `ab5fb2b70f0e` |
-| `docs/01-diagnostico-consejos/diagnostico-propuesta.md` | 6316 | `4cc51800a4ee` |
-| `docs/01-diagnostico-consejos/v2-consolidacion-3-consejos.md` | 4046 | `e275b0efa701` |
-| `docs/02-prospeccion-gobierno-b2b/convocatorias-gobierno-32-estados.md` | 19825 | `dc86e655e7b8` |
-| `docs/02-prospeccion-gobierno-b2b/convocatorias-gobierno-federal.md` | 25096 | `7dd94403b7dd` |
-| `docs/02-prospeccion-gobierno-b2b/demanda-no-gobierno.md` | 17806 | `8a460dd799be` |
-| `docs/02-prospeccion-gobierno-b2b/denue-industrial-nacional-global.md` | 15071 | `70f39ca4505c` |
-| `docs/02-prospeccion-gobierno-b2b/denue-minorista-mayoreo.md` | 14354 | `04b311586767` |
-| `docs/02-prospeccion-gobierno-b2b/top100-consolidacion.md` | 3414 | `10399d4e174f` |
-| `docs/03-refresh27-sku-crm/crm-erp-interno-refresh27.md` | 3619 | `35a1679ab409` |
-| `docs/03-refresh27-sku-crm/inventario-sku-bolsa-vivero-21dic.md` | 1917 | `e05dcb31c299` |
-| `docs/03-refresh27-sku-crm/inventario-sku-envases-macetas-hogar-21dic.md` | 1197 | `2cbb8959574b` |
-| `docs/03-refresh27-sku-crm/inventario-sku-insumos-invernadero-21dic.md` | 1152 | `4eb6e0c3c3f6` |
-| `docs/03-refresh27-sku-crm/inventario-sku-limpieza-herramientas-empaque-21dic.md` | 900 | `097036a4601b` |
-| `docs/03-refresh27-sku-crm/refactor-refresh-27.md` | 4170 | `62f5dc77fd29` |
-| `docs/04-etl-2027-osint/etl-11-12-directorios-sheets-inicio-2027.md` | 10674 | `86e78f01ab58` |
-| `docs/04-etl-2027-osint/etl-2027-fuentes-1-6.md` | 8442 | `e3aeb1bc3c06` |
-| `docs/04-etl-2027-osint/etl-2027-fuentes-7-12.md` | 4603 | `6759bbfa81d1` |
-| `docs/04-etl-2027-osint/etl-2027-low-hanging.md` | 7798 | `5363a5a41615` |
-| `docs/04-etl-2027-osint/etl-2027-morelos-b2b.md` | 4384 | `42cc2ef5d4e5` |
-| `docs/04-etl-2027-osint/etl-osint-31-fuentes.md` | 5741 | `f651fbe83bc6` |
-| `docs/05-kaizen-shl-devlog/devlog.md` | 69718 | `8b1c7861fa07` |
-| `docs/05-kaizen-shl-devlog/kaizen-p-21dic.md` | 28369 | `234305961709` |
-| `historia/ARTEFACTOS.md` | 1996 | `b701e99453a1` |
-| `historia/CHECKLIST-LITERAL-PEDIDOS-CHRIS.md` | 9115 | `50d4bcdab1ca` |
-| `historia/CHECKPOINT-2026-12-21-2340.md` | 4521 | `5a0b669ff5f3` |
-| `historia/CRONOLOGIA.md` | 5292 | `b419c5d31b5a` |
-| `historia/DECISIONES-Y-GATES.md` | 2293 | `e612f23137e8` |
-| `historia/KAIZEN-P01-P08-FORMATO-COMPLETO.md` | 8281 | `26b976e05dff` |
-| `historia/LOGS-REFS-Y-GAP-REPO.md` | 4477 | `92d43de194f9` |
-| `historia/RECAP-MAX-VERBOSE-2026-12-21-2346.md` | 9414 | `6214c092c7ca` |
-| `historia/REFS-LINKS.md` | 24360 | `fd72e3102f79` |
-| `historia/TANDAS-SHL-KAIZEN.md` | 3356 | `b13ecff8fcc8` |
-
-## No incluido
-- 648 JPG ~38MB: snapshot UTF-8 ≤16MiB sin binarios; manifiesto en data/.
-- Fuente artefactos web: anti-REA, por slug/versión.
-- Cron/memoria personal y secretos: fuera.
-- Sync record GitHub: excluido, junto al árbol local.
+| Archivo | Bytes | SHA-256 |
+|---|---|---|
+| .gitignore | 298 | aa5133b3c355f358 |
+| CONTRIBUTING.md | 2194 | b9c4b7183e2c54e6 |
+| README.md | 3844 | 36adb0b809329534 |
+| capturas-sitio-original/categoria.html | 25426 | 7b93eeecba2ecc56 |
+| capturas-sitio-original/contacto.html | 28522 | 322c4d56091b66c7 |
+| capturas-sitio-original/home.html | 28595 | adf1eb67334b6569 |
+| capturas-sitio-original/productos.html | 47095 | 490bbf6ef2bf6f02 |
+| data/imagenes-manifiesto.csv | 94019 | 14db0ba3a350832a |
+| data/top-500-polietilenos-csv-master.csv | 379011 | 1b45aac3770ff751 |
+| docs/01-diagnostico-consejos/auditoria-menu-triple-consejo.md | 22782 | 0f63e15ad668a8bd |
+| docs/01-diagnostico-consejos/canonical-facts.md | 9782 | 0999879704631c37 |
+| docs/01-diagnostico-consejos/consejo-1-diseno-ux-marca-auditoria-v1.md | 17472 | 8a018a5693bd6d3f |
+| docs/01-diagnostico-consejos/consejo-2-ingenieria-ecommerce-seo.md | 28905 | 6652f49de48eec26 |
+| docs/01-diagnostico-consejos/consejo-3-comercial-contenido-expansion.md | 33029 | b30ea6244050fc97 |
+| docs/01-diagnostico-consejos/debate-consejo-1.md | 68245 | 07758ded3e53002e |
+| docs/01-diagnostico-consejos/debate-consejo-2.md | 78432 | 1b4bef6108b7bd21 |
+| docs/01-diagnostico-consejos/debate-consejo-3.md | 33732 | ab5fb2b70f0e3291 |
+| docs/01-diagnostico-consejos/diagnostico-propuesta.md | 6316 | 4cc51800a4ee6a82 |
+| docs/01-diagnostico-consejos/v2-consolidacion-3-consejos.md | 4046 | e275b0efa701b480 |
+| docs/02-prospeccion-gobierno-b2b/convocatorias-gobierno-32-estados.md | 19825 | dc86e655e7b89bbc |
+| docs/02-prospeccion-gobierno-b2b/convocatorias-gobierno-federal.md | 25096 | 7dd94403b7dda3ac |
+| docs/02-prospeccion-gobierno-b2b/demanda-no-gobierno.md | 17806 | 8a460dd799bee906 |
+| docs/02-prospeccion-gobierno-b2b/denue-industrial-nacional-global.md | 15071 | 70f39ca4505cc0a5 |
+| docs/02-prospeccion-gobierno-b2b/denue-minorista-mayoreo.md | 14354 | 04b3115867672f06 |
+| docs/02-prospeccion-gobierno-b2b/top100-consolidacion.md | 3414 | 10399d4e174fe1e9 |
+| docs/03-refresh27-sku-crm/crm-erp-interno-refresh27.md | 3619 | 35a1679ab4092889 |
+| docs/03-refresh27-sku-crm/inventario-sku-bolsa-vivero-21dic.md | 1917 | e05dcb31c29960fe |
+| docs/03-refresh27-sku-crm/inventario-sku-envases-macetas-hogar-21dic.md | 1197 | 2cbb8959574b586f |
+| docs/03-refresh27-sku-crm/inventario-sku-insumos-invernadero-21dic.md | 1152 | 4eb6e0c3c3f6d11b |
+| docs/03-refresh27-sku-crm/inventario-sku-limpieza-herramientas-empaque-21dic.md | 900 | 097036a4601b4fc5 |
+| docs/03-refresh27-sku-crm/refactor-refresh-27.md | 4170 | 62f5dc77fd2930d1 |
+| docs/04-etl-2027-osint/etl-11-12-directorios-sheets-inicio-2027.md | 10674 | 86e78f01ab587505 |
+| docs/04-etl-2027-osint/etl-2027-fuentes-1-6.md | 8442 | e3aeb1bc3c06512c |
+| docs/04-etl-2027-osint/etl-2027-fuentes-7-12.md | 4603 | 6759bbfa81d1b413 |
+| docs/04-etl-2027-osint/etl-2027-low-hanging.md | 7798 | 5363a5a416159253 |
+| docs/04-etl-2027-osint/etl-2027-morelos-b2b.md | 4384 | 42cc2ef5d4e59557 |
+| docs/04-etl-2027-osint/etl-osint-31-fuentes.md | 5741 | f651fbe83bc6a0b8 |
+| docs/05-kaizen-shl-devlog/devlog.md | 69718 | 8b1c7861fa0772af |
+| docs/05-kaizen-shl-devlog/kaizen-p-21dic.md | 244136 | 6083b31123e6c26d |
+| docs/06-videopitch/00-formulacion-videopitch-3min-v1.md | 26899 | e39b9c1afb87eb69 |
+| docs/06-videopitch/01-base-de-hechos-gate1.md | 1000 | 1a6d6ff56ccc866c |
+| docs/06-videopitch/02-guion-beats-camara-gate1-v2.md | 16400 | 946135e6450a67ec |
+| docs/06-videopitch/03-pipeline-y-gan.md | 714 | 923d1f30a15c0489 |
+| docs/06-videopitch/04-outro-recap-33s-v3.md | 4672 | 15f25d93742e883a |
+| docs/06-videopitch/05-guion-consolidado-v3-3m33.md | 361 | 52cd557986c2c861 |
+| docs/06-videopitch/06-guion-v4-lenguaje-simple.md | 6706 | 24e5555cab014bfe |
+| docs/06-videopitch/07-guion-v5-ortografia-recap.md | 4265 | 19d37acfeae5c1ff |
+| docs/06-videopitch/MANIFIESTO-BINARIOS.md | 15201 | 562ca0f00d8aeb28 |
+| historia/ARTEFACTOS.md | 2556 | fd0566ef867f2aa5 |
+| historia/CHECKLIST-LITERAL-PEDIDOS-CHRIS.md | 9115 | 50d4bcdab1ca90c2 |
+| historia/CHECKPOINT-2026-12-21-2340.md | 4521 | 5a0b669ff5f34b5d |
+| historia/CHECKPOINT-2026-12-22-1733.md | 5726 | 83e2bcc8fb384cf6 |
+| historia/CRONOLOGIA.md | 7680 | c52ce4a752fed175 |
+| historia/DECISIONES-Y-GATES.md | 3301 | 9423c1cc46c31fb7 |
+| historia/INSIGHTS-Y-ACTIONABLES.md | 34950 | cb47feaaff4d2d0f |
+| historia/KAIZEN-P01-P08-FORMATO-COMPLETO.md | 8281 | 26b976e05dff1ca1 |
+| historia/LOGS-REFS-Y-GAP-REPO.md | 4477 | 92d43de194f9bfab |
+| historia/RECAP-MAX-VERBOSE-2026-12-21-2346.md | 9414 | 6214c092c7ca3a14 |
+| historia/REFS-LINKS.md | 24360 | fd72e3102f797f5e |
+| historia/TANDAS-SHL-KAIZEN.md | 8048 | 2c8a64f29f946343 |
