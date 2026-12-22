@@ -24,3 +24,20 @@
 - Link Sheets inventario real (columnas/unidad/frecuencia); padrón ComprasMX; PAAAS SEPOMEX/SADER/IMSS; bases PDF cantidades Senado/UGTO/consolidada/Morelos.
 - Reconciliar: SEPOMEX $4.70M viejo vs valijas $4,456,302; total ganado 28/$27,385,688 no verificado.
 - Publicar build actual al enlace público: solo con orden explícita de Chris.
+
+## Actualización 22 dic 2026 — gates vigentes
+
+- Gate tap/veredicto de Chris en su pantalla: abierto; sin «bien y completo».
+- Gate publicar/sincronizar builds website/ops: cerrado hasta orden explícita;
+  enlace compartido en versión anterior.
+- Gate videopitch 4 (escucha render v1/v2): pendiente de Chris.
+- Gate contacto: nadie contactado; nada enviado a PDS/PolySur/PECSA/leads.
+- Decisión repo público vs privado vs showcase saneado: de Chris, sin resolver
+  en silencio. La fuente puede ser pública (convocatorias, DENUE, sitios
+  oficiales, contactos laborales publicados) y la síntesis seguir siendo
+  trabajo interno derivado (diagnóstico, scoring, unit economics propuestos,
+  guiones, Kaizen). Tabla de clasificación en README.
+- Método declarado para auditor externo: ETL OSINT libre sobre fuentes
+  públicas (Postor/DOF/ComprasMX/portales/DENUE/dorks abiertos), sin bypass,
+  sin credenciales ajenas, sin datos privados; propuestas marcadas
+  [PROPUESTA], no aprobadas por PDS.

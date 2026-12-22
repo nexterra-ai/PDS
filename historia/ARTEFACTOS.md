@@ -16,3 +16,14 @@ Fuente/prompts no se publican (anti-REA): aquí solo slug, qué es y estado. Las
 - Bolsa vivero 63 claves (40 BOLVIV + 17 BOLFRST + 6 BLSTTUB); insumos invernadero 153; limpieza/herramientas/empaque 73.
 - 324 imágenes originales + 324 mejoradas; manifiesto `data/imagenes-manifiesto.csv`; binarios fuera de este push (ver INDEX.md).
 - Precios visibles en origen: 0/269. Ningún precio inventado en ninguna pieza.
+
+## Actualización 22 dic 2026
+
+- Website cliente: builds posteriores sin publicar (v44 P-19a, v51 P-26a,
+  P-27a, v55 facetas, build P-48a); enlace público en versión anterior.
+- Ops interno: builds v23→v38 sin publicar externamente; sin enlace público.
+- Videopitch: render v1 16:9+9:16 170.000 s cerrado (P-47); render v2 en
+  curso al corte 17:33 CST; binarios fuera del repo, manifiesto en
+  `docs/06-videopitch/MANIFIESTO-BINARIOS.md`.
+- Repo: actualización 22 dic por tandas atómicas documentadas; ver
+  `historia/CHECKPOINT-2026-12-22-1733.md`.
