@@ -1,0 +1,17 @@
+# Binarios e imágenes: indexadas en data/imagenes-manifiesto.csv, subir vía git/LFS
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Secretos / entorno
+.env
+*.env*
+*secret*
+*.pem
+*.key
+credentials*
+
+# Sync metadata del conector (nunca al repo)
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
