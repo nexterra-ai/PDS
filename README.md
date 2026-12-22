@@ -33,3 +33,5 @@ Síndrome DiagnosticaDoc: «Autoridad fabril silenciosa: décadas fabricando lo 
 - `historia/DECISIONES-Y-GATES.md` — decisiones de Chris que mandan y gates abiertos.
 - `historia/REFS-LINKS.md` — URLs extraídas de los documentos.
 - `docs/01…05` — documentos originales por frente. `data/` — CSV master y manifiesto de imágenes. `capturas-sitio-original/` — HTML crudo del sitio original (CSRF redactado).
+
+- `historia/CHECKPOINT-2026-12-21-2340.md` — pausa, bug clicks causa/solución, checklist pedidos, tokens, gate.
