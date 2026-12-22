@@ -37,3 +37,72 @@ Método (regla de Chris): cada tanda lleva fila P-xx con qué pidió literal, qu
 - P-12b ops: búsqueda acentos, duplicado, overflow 2,000 chars, ETL montos inventados → corregidos probe.
 - Regresión 23:12/23:21 hero/ClaudIA/clicks → fix tap probe 23:39, gate Chris, pausa build.
 - Recap/checklist/kaizen P01-P08/logs-refs 23:46: solo documentación, push repo.
+
+## Mapa ronda tras ronda 21 noche → 22 dic (P-13→P-48a, videopitch P-30→P-47)
+
+Cada fila existe íntegra en el Kaizen completo con literal/entendido/builder/hecho/verificado/falló/aprendido. Numeración intercalada declarada: P-30→P-47 videopitch hilo aparte; por eso SHL website salta P-29a→P-33a→P-48a y ops P-29b→P-33b. Huecos de evidencia: builder literals 3–20 dic y probe logs crudos no conservados (declarado, no reconstruido).
+
+- P-09 — Ronda SHL 21 dic 21:24 CST (cron 30m)
+- P-10a — Ronda SHL 21 dic 21:52 CST (cron 30m, ops)
+- P-10b — Ronda SHL 21 dic 21:52 CST (cron 30m, website)
+- P-11a — Ronda SHL 21 dic 22:25 CST (cron 30m, website)
+- P-11b — Ronda SHL 21 dic 22:46 CST (cron 30m, ops interno)
+- P-12a — Ronda SHL 21 dic 22:53 CST (cron 30m, website)
+- P-12b — Ronda SHL 21 dic 23:10 CST (cron 30m, ops interno)
+- P-13a — Ronda SHL 21 dic 23:22 CST (cron 30m, website)
+- P-13b — Ronda SHL 21 dic 23:52 CST (cron 30m, ops interno)
+- P-14a — Ronda SHL 22 dic 00:22 CST (cron 30m, website)
+- P-14b — Ronda SHL 22 dic 00:52 CST (cron 30m, ops interno)
+- P-15a — Ronda SHL 22 dic 01:23 CST (cron 30m, website)
+- P-15b — Ronda SHL 22 dic 01:52 CST (cron 30m, ops interno)
+- P-16a — Ronda SHL 22 dic 02:22 CST (cron 30m, website)
+- P-16b — Ronda SHL 22 dic 02:52 CST (cron 30m, ops interno)
+- P-17a — Ronda SHL 22 dic 03:23 CST (cron 30m, website)
+- P-17b — Ronda SHL 22 dic 03:52 CST (cron 30m, ops interno)
+- P-18a — Ronda SHL 22 dic 04:22 CST (cron 30m, website)
+- P-18b — Ronda SHL 22 dic 04:52 CST (cron 30m, ops interno)
+- P-19a — Ronda SHL 22 dic 05:22 CST (cron 30m, website)
+- P-19b — Ronda SHL 22 dic 05:52 CST (cron 30m, ops interno)
+- P-20a — Ronda SHL 22 dic 06:23 CST (cron 30m, website)
+- P-20b — Ronda SHL 22 dic 06:54 CST (cron 30m, ops interno)
+- P-21a — Ronda SHL 22 dic 07:44 CST (cron 30m, website)
+- P-21b — Ronda SHL 22 dic ~07:52 CST (cron 30m, ops interno)
+- P-22a — Ronda SHL 22 dic 08:22 CST (cron 30m, website)
+- P-22b — Ronda SHL 22 dic ~09:00 CST (cron 30m, ops interno)
+- P-23a — Ronda SHL 22 dic 09:23 CST (cron 30m, website)
+- P-23b — Ronda SHL 22 dic ~09:53 CST (cron 30m, ops interno)
+- P-24a — Ronda SHL 22 dic ~10:24 CST (cron 30m, website)
+- P-24b — Ronda SHL 22 dic ~10:52 CST (cron 30m, ops interno)
+- P-25a — Ronda SHL 22 dic ~11:22 CST (cron 30m, website)
+- P-25b — Ronda SHL 22 dic ~11:54 CST (cron 30m, ops interno)
+- P-26a — Ronda SHL 22 dic ~12:23 CST (cron 30m, website)
+- P-26b — Ronda SHL 22 dic ~12:52 CST (cron 30m, ops interno)
+- P-27a — Ronda SHL 22 dic ~13:22 CST (cron 30m, website)
+- P-27b — Ronda SHL 22 dic ~13:52 CST (cron 30m, ops interno)
+- P-28a — Ronda SHL 22 dic ~14:24 CST (cron 30m, website)
+- P-28b — Ronda SHL 22 dic ~14:54 CST (cron 30m, ops interno)
+- P-29a — Ronda SHL 22 dic ~15:30 CST (cron 30m, website cliente)
+- P-29b — Ronda SHL 22 dic ~15:52 CST (cron 30m, ops interno)
+- P-30-videopitch — Formulación videopitch animation 3:00, 22 dic 2026 ~16:07 CST (hilo aparte)
+- P-31-videopitch-gate1 — Guion v2 Gate 1, 22 dic 2026 16:16 CST
+- P-32-videopitch-gate2 — Alternativas de voz, 22 dic 2026 16:21 CST
+- P-33-videopitch-outro — Outro recap +33 s v3, 22 dic 2026 16:23 CST
+- P-34-videopitch-outro-aprobado — 22 dic 2026 16:28 CST
+- P-35-videopitch-v4-simple — Lenguaje simple máximo detalle, 22 dic 2026 16:29 CST
+- P-36-videopitch-v4-aprobado — 22 dic 2026 16:31 CST
+- P-37-videopitch-vo-B — VO completa v4 voz B, 22 dic 2026 16:32 CST
+- P-38-videopitch-retempo — Ritmo natural 2:50 aprobado, 22 dic 2026 16:41 CST
+- P-39-videopitch-gate3 — Contact sheet 16 partes, 22 dic 2026 16:42 CST
+- P-40-videopitch-gate3-generico — Corrección de estilo, 22 dic 2026 16:43 CST
+- P-41-videopitch-riel-nivel — Equiparar proceso RIEL, 22 dic 2026 16:44 CST
+- P-42-videopitch-mb-sb — Moodboard y storyboard antes de escenas, 22 dic 2026 16:44 CST
+- P-43-videopitch-mb-sb-v2 — Escenas clave nivel RIEL, 22 dic 2026 16:46 CST
+- P-44-videopitch-tanda1 — Tanda 1 beats 1-6 nivel RIEL, 22 dic 2026 16:47 CST
+- P-33a — Ronda SHL 22 dic ~16:22 CST (cron 30m, website cliente)
+- P-45-videopitch-tanda2 — Tanda 2 beats 7-12, 22 dic 2026 16:49 CST
+- P-33b — Ronda SHL 22 dic ~16:52 CST (cron 30m, ops interno)
+- P-46-videopitch-tanda3-gate3 — Outro 13-16 y Gate 3 corregido, 22 dic 2026 17:00 CST
+- P-47-videopitch-render-v1 — Render 2:50, 22 dic 2026 17:02 CST
+- P-48a — Ronda SHL 22 dic ~17:22 CST (cron 30m, website cliente)
+
+Conteo verificado al copiar: 62 encabezados ### P- (P-09→P-48a) + P-01→P-08 en formato compacto al inicio del Kaizen. Ninguna fila resumida ni omitida.
