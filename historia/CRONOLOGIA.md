@@ -32,3 +32,37 @@ Registro retroactivo al crear el repo (21 dic 2026). Fechas/horas CST según rep
 ## Fechas que mueven (inicio 2027)
 
 - 23–30 dic 2026: fallos CDMX/BCS/SEMOVI, cazar ganador subproveedor. 30 dic: refrendo padrón Querétaro. 31 dic: PAAAS 2027 SEPOMEX/SADER/IMSS. 13 ene 2027 11:00 apertura Guanajuato `LA-70-Q94-911043999-I-5-2027`, fallo 2 feb. Nada contactar sin Chris.
+
+## 21 dic 2026 noche → 22 dic 2026 — rondas SHL, videopitch, repo
+
+- 21 dic 23:47 Último push previo a esta actualización: `a26480b` recap max
+  verbose (49 archivos). 23:54 Chris confirma: «si ya volvio» la navegación,
+  tras la corrección navHash/touchend (causa raíz: webview iframe de origen
+  opaco donde pushState/hash fallan en silencio; patrón: renderizar directo
+  desde el href tocado, ruta en memoria, URL solo cortesía en try/catch).
+- 22 dic 00:00 Debug UI/UX viewers Tienda/Catálogo entregado en probe (filtros/
+  headers compactos al scroll, mosaico foto+caption). Salvedad: captura desktop
+  del Home con áreas blancas `[FOTO REAL · COMPARTIDA]` bajo el fold; builder
+  sostiene que pintan al scroll. Pantalla de Chris manda; sin veredicto aún.
+- 22 dic 00:22→17:22 Rondas SHL cada 30 min, fila por pasada en el Kaizen
+  completo: P-14a/b→P-29a/b, P-33a/b, P-48a (website a / ops b). Defecto →
+  corrección → re-prueba → salvedad en cada fila; incluye rondas sin defecto e
+  inspecciones. Mapa en `historia/TANDAS-SHL-KAIZEN.md`; detalle íntegro en
+  `docs/05-kaizen-shl-devlog/kaizen-p-21dic.md`.
+- 22 dic 16:07 Videopitch en hilo aparte por orden de Chris: concurso 12→7→3→1,
+  ganador C2 «El catálogo que se ordena solo» 92/100 (P-30), Gate 0/1 (P-31),
+  3 voces Gate 2 (P-32), outro +33 s total 3:33 (P-33/P-34), guion v4 lenguaje
+  simple (P-35/P-36), voz B elegida y VO completa 133.37 s (P-37), retempo
+  2:50 (P-38), Gate 3 genérico reconocido (P-39/P-40) y rehecho nivel RIEL por
+  tandas 1–3 (P-41→P-46), render v1 16:9+9:16 170.000 s (P-47), Gate 4 de
+  Chris pendiente. Guion v5 ortografía/entonación + VO Helio + render v2 en
+  curso al corte 17:33. Docs en `docs/06-videopitch/`.
+- 22 dic 17:33 Chris pregunta si la última versión está reflejada en el repo y
+  ordena actualizar documentando todo, con prácticas Sr dev, no todo de golpe,
+  commits bien documentados, worktrees/subs si se requiere y repo auditable
+  como screening laboral. Respuesta verificada en remoto: no estaba (head
+  `a26480b` del 21 dic 23:47). Actualización por tandas atómicas:
+  `historia/CHECKPOINT-2026-12-22-1733.md`.
+- Estado: sin «bien y completo» de Chris; builds website/ops sin publicar ni
+  sincronizar (enlace compartido en versión anterior); nada enviado a
+  PDS/PolySur/PECSA/leads; Safari/WebKit real sin probar.
