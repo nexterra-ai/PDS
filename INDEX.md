@@ -1,12 +1,12 @@
 # INDEX — repo PDS
 
-Regenerado 22 dic 2026 21:26 CST (corte P-53b). Bytes y SHA-256 por archivo.
+Regenerado 23 dic 2026 05:55 CST (corte P-62a). Bytes y SHA-256 por archivo.
 
 | Archivo | Bytes | SHA-256 |
 |---|---|---|
 | .gitignore | 298 | aa5133b3c355f358 |
 | CONTRIBUTING.md | 2194 | b9c4b7183e2c54e6 |
-| README.md | 3874 | bd14bd1172570218 |
+| README.md | 3884 | e57cde47ac55a703 |
 | capturas-sitio-original/categoria.html | 25426 | 7b93eeecba2ecc56 |
 | capturas-sitio-original/contacto.html | 28522 | 322c4d56091b66c7 |
 | capturas-sitio-original/home.html | 28595 | adf1eb67334b6569 |
@@ -42,7 +42,7 @@ Regenerado 22 dic 2026 21:26 CST (corte P-53b). Bytes y SHA-256 por archivo.
 | docs/04-etl-2027-osint/etl-2027-morelos-b2b.md | 4384 | 42cc2ef5d4e59557 |
 | docs/04-etl-2027-osint/etl-osint-31-fuentes.md | 5741 | f651fbe83bc6a0b8 |
 | docs/05-kaizen-shl-devlog/devlog.md | 69718 | 8b1c7861fa0772af |
-| docs/05-kaizen-shl-devlog/kaizen-p-21dic.md | 280088 | 74fd1a73c3334c7b |
+| docs/05-kaizen-shl-devlog/kaizen-p-21dic.md | 360183 | 9cf1006714f111fe |
 | docs/06-videopitch/00-formulacion-videopitch-3min-v1.md | 26899 | e39b9c1afb87eb69 |
 | docs/06-videopitch/01-base-de-hechos-gate1.md | 1000 | 1a6d6ff56ccc866c |
 | docs/06-videopitch/02-guion-beats-camara-gate1-v2.md | 16400 | 946135e6450a67ec |
@@ -59,6 +59,7 @@ Regenerado 22 dic 2026 21:26 CST (corte P-53b). Bytes y SHA-256 por archivo.
 | historia/CHECKPOINT-2026-12-21-2340.md | 4521 | 5a0b669ff5f34b5d |
 | historia/CHECKPOINT-2026-12-22-1733.md | 5726 | 83e2bcc8fb384cf6 |
 | historia/CHECKPOINT-2026-12-22-2004.md | 1520 | fb5d83161148fa0d |
+| historia/CHECKPOINT-2026-12-23-0555.md | 2227 | 1b3983104824a6eb |
 | historia/CRONOLOGIA.md | 7680 | c52ce4a752fed175 |
 | historia/DECISIONES-Y-GATES.md | 3301 | 9423c1cc46c31fb7 |
 | historia/INSIGHTS-Y-ACTIONABLES.md | 34950 | cb47feaaff4d2d0f |
@@ -66,5 +67,5 @@ Regenerado 22 dic 2026 21:26 CST (corte P-53b). Bytes y SHA-256 por archivo.
 | historia/LOGS-REFS-Y-GAP-REPO.md | 4477 | 92d43de194f9bfab |
 | historia/RECAP-MAX-VERBOSE-2026-12-21-2346.md | 9414 | 6214c092c7ca3a14 |
 | historia/REFS-LINKS.md | 24360 | fd72e3102f797f5e |
-| historia/TANDAS-SHL-KAIZEN.md | 10055 | f0cb5dfd510d1cf6 |
+| historia/TANDAS-SHL-KAIZEN.md | 12188 | a61087a4f9d2ab36 |
 | INDEX.md | (este archivo) | — |

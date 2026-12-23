@@ -26,7 +26,7 @@ trabajo, no ingreso.
 | Imágenes | 324 originales + 324 mejoradas | Manifiesto en `data/`; binarios fuera del repo |
 | Inventario fuente | 279 registros estables + 9 fantasmas † | Minería en vivo .com.mx 21 dic 2026 |
 | Prospección | Top 511 (191 reales + 320 vigilancia) | CSV master 511×19 en `data/`; vigilancia ≠ prospecto confirmado |
-| Rondas SHL/Kaizen | P-01→P-53b, fila por pasada (corte 22 dic 2026 21:26 CST) | Literal→entendido→builder→hecho→verificado→falló→aprendido |
+| Rondas SHL/Kaizen | P-01→P-62a, 89 filas, fila por pasada (corte 23 dic 2026 05:55 CST) | Literal→entendido→builder→hecho→verificado→falló→aprendido |
 | Videopitch | Render v1 170.000 s 16:9+9:16 | Concurso 12→7→3→1, gates HITL; Gate 4 pendiente |
 
 Métodos: SHL/Kaizen (self-healing loop: probar → defecto → corregir →
@@ -55,11 +55,11 @@ personales. La decisión de visibilidad (público vs privado vs showcase
 saneado) es de Chris y queda documentada como actionable, no resuelta en
 silencio.
 
-## Estado al 22 dic 2026
+## Estado al 23 dic 2026
 
 Sin «bien y completo» del operador: gate vigente su tap/veredicto en pantalla.
 Builds website/ops sin publicar ni sincronizar (enlace compartido en versión
 anterior). Safari/WebKit real sin probar. Detalle:
-`historia/CHECKPOINT-2026-12-22-1733.md`, cronología en
+`historia/CHECKPOINT-2026-12-23-0555.md`, cronología en
 `historia/CRONOLOGIA.md`, índice completo en `INDEX.md`, convenciones en
 `CONTRIBUTING.md`.
