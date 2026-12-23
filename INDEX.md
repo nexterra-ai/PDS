@@ -1,12 +1,12 @@
 # INDEX — repo PDS
 
-Regenerado 22 dic 2026. Bytes y SHA-256 por archivo.
+Regenerado 22 dic 2026 21:26 CST (corte P-53b). Bytes y SHA-256 por archivo.
 
 | Archivo | Bytes | SHA-256 |
 |---|---|---|
 | .gitignore | 298 | aa5133b3c355f358 |
 | CONTRIBUTING.md | 2194 | b9c4b7183e2c54e6 |
-| README.md | 3844 | 36adb0b809329534 |
+| README.md | 3874 | bd14bd1172570218 |
 | capturas-sitio-original/categoria.html | 25426 | 7b93eeecba2ecc56 |
 | capturas-sitio-original/contacto.html | 28522 | 322c4d56091b66c7 |
 | capturas-sitio-original/home.html | 28595 | adf1eb67334b6569 |
@@ -42,7 +42,7 @@ Regenerado 22 dic 2026. Bytes y SHA-256 por archivo.
 | docs/04-etl-2027-osint/etl-2027-morelos-b2b.md | 4384 | 42cc2ef5d4e59557 |
 | docs/04-etl-2027-osint/etl-osint-31-fuentes.md | 5741 | f651fbe83bc6a0b8 |
 | docs/05-kaizen-shl-devlog/devlog.md | 69718 | 8b1c7861fa0772af |
-| docs/05-kaizen-shl-devlog/kaizen-p-21dic.md | 244136 | 6083b31123e6c26d |
+| docs/05-kaizen-shl-devlog/kaizen-p-21dic.md | 280088 | 74fd1a73c3334c7b |
 | docs/06-videopitch/00-formulacion-videopitch-3min-v1.md | 26899 | e39b9c1afb87eb69 |
 | docs/06-videopitch/01-base-de-hechos-gate1.md | 1000 | 1a6d6ff56ccc866c |
 | docs/06-videopitch/02-guion-beats-camara-gate1-v2.md | 16400 | 946135e6450a67ec |
@@ -51,11 +51,14 @@ Regenerado 22 dic 2026. Bytes y SHA-256 por archivo.
 | docs/06-videopitch/05-guion-consolidado-v3-3m33.md | 361 | 52cd557986c2c861 |
 | docs/06-videopitch/06-guion-v4-lenguaje-simple.md | 6706 | 24e5555cab014bfe |
 | docs/06-videopitch/07-guion-v5-ortografia-recap.md | 4265 | 19d37acfeae5c1ff |
-| docs/06-videopitch/MANIFIESTO-BINARIOS.md | 15201 | 562ca0f00d8aeb28 |
+| docs/06-videopitch/08-outro-corregido-v6.md | 1276 | 382b1ac9fafd6351 |
+| docs/06-videopitch/09-estado-v3-v4-2026-12-22-2004.md | 2282 | bbdeadd0d14cfadd |
+| docs/06-videopitch/MANIFIESTO-BINARIOS.md | 15731 | 843bd0a1f663c27f |
 | historia/ARTEFACTOS.md | 2556 | fd0566ef867f2aa5 |
 | historia/CHECKLIST-LITERAL-PEDIDOS-CHRIS.md | 9115 | 50d4bcdab1ca90c2 |
 | historia/CHECKPOINT-2026-12-21-2340.md | 4521 | 5a0b669ff5f34b5d |
 | historia/CHECKPOINT-2026-12-22-1733.md | 5726 | 83e2bcc8fb384cf6 |
+| historia/CHECKPOINT-2026-12-22-2004.md | 1520 | fb5d83161148fa0d |
 | historia/CRONOLOGIA.md | 7680 | c52ce4a752fed175 |
 | historia/DECISIONES-Y-GATES.md | 3301 | 9423c1cc46c31fb7 |
 | historia/INSIGHTS-Y-ACTIONABLES.md | 34950 | cb47feaaff4d2d0f |
@@ -63,4 +66,5 @@ Regenerado 22 dic 2026. Bytes y SHA-256 por archivo.
 | historia/LOGS-REFS-Y-GAP-REPO.md | 4477 | 92d43de194f9bfab |
 | historia/RECAP-MAX-VERBOSE-2026-12-21-2346.md | 9414 | 6214c092c7ca3a14 |
 | historia/REFS-LINKS.md | 24360 | fd72e3102f797f5e |
-| historia/TANDAS-SHL-KAIZEN.md | 8048 | 2c8a64f29f946343 |
+| historia/TANDAS-SHL-KAIZEN.md | 10055 | f0cb5dfd510d1cf6 |
+| INDEX.md | (este archivo) | — |
