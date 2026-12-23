@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polietilenos del Sur — Refresh 27 · build in public</title>
+<meta name="description" content="Proceso abierto y auditable, ronda tras ronda: diagnóstico, website ecommerce B2B, CRM/ERP, prospección gobierno/B2B con ETL de fuentes públicas y videopitch. Propuesta en construcción, no cliente cerrado.">
+<style>
+:root{--verde:#278550;--oscuro:#185231;--medio:#5B9976;--acento:#53CD88;--hueso:#F7F5EF;--tinta:#14231a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--hueso);color:var(--tinta);line-height:1.55}
+header{background:linear-gradient(160deg,var(--oscuro),var(--verde));color:#fff;padding:3.2rem 1.25rem 2.6rem}
+.wrap{max-width:920px;margin:0 auto;padding:0 1.25rem}
+header .wrap{padding:0}
+h1{margin:.2rem 0 .6rem;font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.15}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--acento);font-weight:700}
+header p{max-width:44rem;margin:.4rem 0}
+main{padding:2rem 0 3rem}
+h2{color:var(--oscuro);margin:2rem 0 .6rem;font-size:1.3rem}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #dfe7df;border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:.65rem .8rem;border-bottom:1px solid #e7eee7;vertical-align:top}
+th{background:#eef5ef;color:var(--oscuro)}
+tr:last-child td{border-bottom:0}
+.card{background:#fff;border:1px solid #dfe7df;border-left:5px solid var(--verde);border-radius:10px;padding:1rem 1.1rem;margin:1rem 0}
+a{color:var(--oscuro);font-weight:600}
+ul{padding-left:1.2rem}li{margin:.3rem 0}
+footer{border-top:1px solid #dfe7df;padding:1.4rem 0 2.4rem;color:#44554a;font-size:.92rem}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:.15rem .7rem;font-size:.85rem;margin:.15rem .3rem .15rem 0}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="kicker">Build in public · proceso auditable</div>
+<h1>Polietilenos del Sur — Refresh 27</h1>
+<p>Proceso abierto, ronda tras ronda: decisiones, errores y evidencia documentados en público, con límites claros. Operador/orquestador: Chris, trabajando con agentes de IA bajo gates humanos (nada irreversible, publicado, enviado ni gastado sin su aprobación).</p>
+<p><span class="badge">Corte: 23 dic 2026, 11:08 CST</span><span class="badge">Kaizen P-01→P-68a · 101 filas</span><span class="badge">Sin «bien y completo»: gate tap del operador</span></p>
+</div>
+</header>
+<main class="wrap">
+<h2>Qué es el proyecto</h2>
+<p>Polietilenos del Sur, S.A. de C.V. (Jiutepec, Morelos; bolsas y películas de plástico flexible, SCIAN 326110) y su filial PolySur. El trabajo: diagnóstico de presencia digital, website ecommerce B2B con catálogo maestro SKU, CRM/ERP interno con unit economics, prospección gobierno/B2B con ETL sobre fuentes públicas y videopitch de propuesta.</p>
+<div class="card"><strong>Es una propuesta en construcción, no un cliente cerrado:</strong> nada ha sido enviado a la empresa ni aprobado por ella; las cifras de pipeline son estimaciones internas de trabajo, no ingreso. Esta página es el showcase del proceso (build in public); no es el website cliente ni contiene su fuente.</div>
+
+<h2>Evidencia, con alcance exacto</h2>
+<table>
+<tr><th>Evidencia</th><th>Cifra</th><th>Alcance</th></tr>
+<tr><td>Catálogo website</td><td>393 fichas, 45 categorías</td><td>Migración SKU 85→393, foto real 393/393 en probe (273 propia, 120 compartida declarada)</td></tr>
+<tr><td>Imágenes</td><td>324 originales + 324 mejoradas</td><td>Manifiesto en <code>data/</code>; binarios fuera del repo</td></tr>
+<tr><td>Inventario fuente</td><td>279 registros estables + 9 fantasmas †</td><td>Minería en vivo .com.mx, 21 dic 2026</td></tr>
+<tr><td>Prospección</td><td>Top 511 (191 reales + 320 vigilancia)</td><td>CSV master 511×19 en <code>data/</code>; vigilancia ≠ prospecto confirmado</td></tr>
+<tr><td>Rondas SHL/Kaizen</td><td>P-01→P-68a, 101 filas</td><td>Fila por pasada: literal→entendido→builder→hecho→verificado→falló→aprendido</td></tr>
+<tr><td>Videopitch</td><td>Master v4, 210.000 s, 16:9 + 9:16</td><td>Concurso 12→7→3→1, gates HITL; Gate 4 pendiente; audio/video fuera del repo por decisión del operador</td></tr>
+</table>
+<p>Métodos: SHL/Kaizen (probar → defecto → corregir → re-probar, anotado por pasada), consejos GAN canónicos, ETL extract→transform→load hasta cada ficha, QA con evidencia (probe declarado como probe, nunca como verificación en pantalla del cliente) y commits atómicos documentados.</p>
+
+<h2>Estado al 23 dic 2026</h2>
+<ul>
+<li><strong>Website cliente:</strong> build v74, ronda P-68a cerrada en probe headless. Enlace público anterior sin sincronizar; publicar es decisión del operador.</li>
+<li><strong>Ops interno:</strong> build v56, ronda P-67b. Pieza interna aparte del website, sin enlace público.</li>
+<li><strong>Tema de la mañana:</strong> reversibilidad y avisos honestos — Deshacer en quitar/vaciar/importar/limpiar/reiniciar y cero éxitos falsos.</li>
+<li><strong>Gates:</strong> tap/veredicto del operador en su teléfono y escucha Gate 4 del videopitch. Safari/WebKit real sin probar.</li>
+<li><strong>Discovery abierto:</strong> WhatsApp único, precios/MOQ/stock, giro PECSA, Acolchados/Rafia, fundación 1982 vs 1984 — marcados [POR CONFIRMAR], nada inventado.</li>
+</ul>
+
+<h2>Clasificación de datos</h2>
+<table>
+<tr><th>Clase</th><th>Qué</th><th>Ejemplos</th></tr>
+<tr><td>Data pública de origen</td><td>Publicada oficialmente por terceros</td><td>Convocatorias/contratos (ComprasMX, DOF, portales), DENUE, sitios oficiales, contactos laborales publicados oficialmente</td></tr>
+<tr><td>Trabajo interno derivado</td><td>Síntesis, juicio y estrategia propios</td><td>Diagnóstico, scoring/pipeline, unit economics propuestos, guiones, Kaizen/errores, bloqueos discovery</td></tr>
+</table>
+<p>ETL de OSINT libre sobre fuentes públicas, sin bypass, sin credenciales ajenas, sin datos privados. Contactos solo laborales publicados oficialmente. Nadie ha sido contactado; nada enviado ni publicado al cliente sin gate. Propuestas marcadas [PROPUESTA]. No se expone fuente de artefactos web, secretos ni datos personales.</p>
+
+<h2>Leer el proceso</h2>
+<ul>
+<li><a href="https://github.com/nexterra-ai/PDS">Repo completo en GitHub</a></li>
+<li><a href="https://github.com/nexterra-ai/PDS/blob/main/historia/CHECKPOINT-2026-12-23-1108.md">Checkpoint 23 dic 2026, 11:08 CST</a></li>
+<li><a href="https://github.com/nexterra-ai/PDS/blob/main/docs/05-kaizen-shl-devlog/kaizen-p-21dic.md">Kaizen: 101 filas, una por pasada</a></li>
+<li><a href="https://github.com/nexterra-ai/PDS/blob/main/historia/TANDAS-SHL-KAIZEN.md">Tandas SHL/Kaizen</a></li>
+<li><a href="https://github.com/nexterra-ai/PDS/blob/main/INDEX.md">Índice del repo con bytes y SHA-256</a></li>
+</ul>
+</main>
+<footer><div class="wrap">Página showcase del proceso, publicada automáticamente en cada push a <code>main</code> vía GitHub Pages. No es el website de Polietilenos del Sur ni una comunicación de la empresa.</div></footer>
+</body>
+</html>
