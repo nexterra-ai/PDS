@@ -1,12 +1,12 @@
 # INDEX — repo PDS
 
-Regenerado 23 dic 2026 11:08 CST (corte P-68a). Bytes y SHA-256 por archivo.
+Regenerado 23 dic 2026 11:12 CST (corte P-68a + tanda Pages). Bytes y SHA-256 por archivo. Workflow Pages local aún no en remoto (403 permiso Workflows), excluido de este índice.
 
 | Archivo | Bytes | SHA-256 |
 |---|---|---|
 | .gitignore | 298 | aa5133b3c355f358 |
 | CONTRIBUTING.md | 2194 | b9c4b7183e2c54e6 |
-| README.md | 3885 | 51a84ea55213348f |
+| README.md | 4057 | 659326fb99372618 |
 | capturas-sitio-original/categoria.html | 25426 | 7b93eeecba2ecc56 |
 | capturas-sitio-original/contacto.html | 28522 | 322c4d56091b66c7 |
 | capturas-sitio-original/home.html | 28595 | adf1eb67334b6569 |
@@ -54,6 +54,8 @@ Regenerado 23 dic 2026 11:08 CST (corte P-68a). Bytes y SHA-256 por archivo.
 | docs/06-videopitch/08-outro-corregido-v6.md | 1276 | 382b1ac9fafd6351 |
 | docs/06-videopitch/09-estado-v3-v4-2026-12-22-2004.md | 2282 | bbdeadd0d14cfadd |
 | docs/06-videopitch/MANIFIESTO-BINARIOS.md | 15731 | 843bd0a1f663c27f |
+| docs/07-pages-autodeploy/README.md | 3489 | fc12767781925dda |
+| docs/07-pages-autodeploy/pages.yml.txt | 1020 | 54da4912a7817f5c |
 | historia/ARTEFACTOS.md | 2556 | fd0566ef867f2aa5 |
 | historia/CHECKLIST-LITERAL-PEDIDOS-CHRIS.md | 9115 | 50d4bcdab1ca90c2 |
 | historia/CHECKPOINT-2026-12-21-2340.md | 4521 | 5a0b669ff5f34b5d |
@@ -68,5 +70,6 @@ Regenerado 23 dic 2026 11:08 CST (corte P-68a). Bytes y SHA-256 por archivo.
 | historia/LOGS-REFS-Y-GAP-REPO.md | 4477 | 92d43de194f9bfab |
 | historia/RECAP-MAX-VERBOSE-2026-12-21-2346.md | 9414 | 6214c092c7ca3a14 |
 | historia/REFS-LINKS.md | 24360 | fd72e3102f797f5e |
-| historia/TANDAS-SHL-KAIZEN.md | 14432 | 690f62202984cda2 |
+| historia/TANDAS-SHL-KAIZEN.md | 15911 | 347b7a3ad063b675 |
+| site/index.html | 7318 | b9599f2ab10d2206 |
 | INDEX.md | (este archivo) | — |

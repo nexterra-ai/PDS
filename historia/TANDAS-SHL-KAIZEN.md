@@ -197,3 +197,30 @@ la siguiente tanda. Cada fila conserva
 literal/entendido/builder/hecho/verificado/falló/aprendido. Builds
 website v74 / ops v56 sin publicar ni sincronizar; enlace compartido
 en versión anterior; sin «bien y completo», gate tap de Chris.
+
+## Actualización 23 dic 2026 11:09–11:12 CST — autodeploy Pages y fotos en tandas
+
+Literales de Chris: 11:09 CST «Déjalo autodeployable en GitHub Pages»
+y 11:12 CST «Igual fraccionarlo con las tandas es sensato no?» (fotos
+curadas livianas por tandas, no 324 de golpe; precedente Mi Cocina
+~62 MB de assets que el conector no subió y quedó zip Cloudflare).
+
+Hecho y verificado en remoto: `site/index.html` showcase
+build-in-public pusheado en `f9621ca` (repo 66→67 archivos), sin
+`<img>` a archivos ausentes. Bloqueos con evidencia: (1) workflow
+`.github/workflows/pages.yml` rechazado dos veces por el conector
+con `403 Resource not accessible by integration` — la GitHub App no
+tiene permiso Workflows; head sin cambios tras cada intento.
+(2) Fotos: subset de 16 WebP (1 por línea, 159,636 B) preparado
+local; prueba de 1 archivo rechazada en validación
+`is not UTF-8` — el snapshot push es solo texto, binarios no pasan
+ni fraccionados, nada subido.
+
+Documentado en `docs/07-pages-autodeploy/` (README con evidencia,
+rutas de activación y alternativas Release/LFS/manual/Cloudflare, +
+`pages.yml.txt` listo para pegar). URL esperada
+`https://nexterra-ai.github.io/PDS/` NO verificada en vivo: Pages no
+está confirmado activo hasta que el workflow entre y corra verde.
+Alcance intacto: Pages serviría el showcase, no la fuente del
+website cliente (anti-REA) ni sincroniza el enlace de Muse; hodl
+audio/video; sin «bien y completo», gate tap de Chris.

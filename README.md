@@ -59,7 +59,9 @@ silencio.
 
 Sin «bien y completo» del operador: gate vigente su tap/veredicto en pantalla.
 Builds website/ops sin publicar ni sincronizar (enlace compartido en versión
-anterior). Safari/WebKit real sin probar. Detalle:
+anterior). Showcase `site/` listo para GitHub Pages; autodeploy bloqueado
+por permiso Workflows de la GitHub App y fotos binarias fuera del conector:
+ver `docs/07-pages-autodeploy/`. Safari/WebKit real sin probar. Detalle:
 `historia/CHECKPOINT-2026-12-23-1108.md`, cronología en
 `historia/CRONOLOGIA.md`, índice completo en `INDEX.md`, convenciones en
 `CONTRIBUTING.md`.
