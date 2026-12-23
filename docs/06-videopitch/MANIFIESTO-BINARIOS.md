@@ -178,3 +178,7 @@ La VO que acompaña a v2 en la misma carpeta es la v5 Helio de la sección 3 (17
 - Correspondencia archivo WebP ↔ beat en `tanda1-nivel-riel/escenas/`.
 - Render v2: gate que lo autorizó, dimensiones de segmentos, captions/cama, nombre y formatos del master final, y su Gate 4.
 - Gate 4 del render v1 (escucha/clic en teléfono) seguía pendiente en P-47; sin constancia posterior dentro de P-30–P-47.
+
+## 10. Actualización 22 dic 2026 20:04 CST (v3/v4, hodl binarios)
+
+Sin subir audio/video por hodl de Chris; solo manifiesto. Detalle en `09-estado-v3-v4-2026-12-22-2004.md`: v3 16:9 185.000 s / 124,552,671 B y 9:16 40,632,368 B; v4 VO v8 Helio 204.513 s, master 16:9 210.000 s / 130,300,472 B, 9:16 crop truncado 48,758,832 B sin moov y re-render marco completo 720×1280 SAR 1:1, 210.000 s, 56,991,540 B verificado en disco. Contact sheets v4 revisados y loudness master −18.01 LUFS TP −1.38 dBTP (P-52); Gate 4 pendiente.
