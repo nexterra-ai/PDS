@@ -26,8 +26,8 @@ trabajo, no ingreso.
 | Imágenes | 324 originales + 324 mejoradas | Manifiesto en `data/`; binarios fuera del repo |
 | Inventario fuente | 279 registros estables + 9 fantasmas † | Minería en vivo .com.mx 21 dic 2026 |
 | Prospección | Top 511 (191 reales + 320 vigilancia) | CSV master 511×19 en `data/`; vigilancia ≠ prospecto confirmado |
-| Rondas SHL/Kaizen | P-01→P-68a, 101 filas, fila por pasada (corte 23 dic 2026 11:08 CST) | Literal→entendido→builder→hecho→verificado→falló→aprendido |
-| Videopitch | Render v1 170.000 s 16:9+9:16 | Concurso 12→7→3→1, gates HITL; Gate 4 pendiente |
+| Rondas SHL/Kaizen | P-01→P-88b, 142 filas, fila por pasada (corte 24 dic 2026 07:45 CST) | Literal→entendido→builder→hecho→verificado→falló→aprendido |
+| Videopitch | Render v4 210.000 s 16:9+9:16, voz Helio, loudness medido | Concurso 12→7→3→1, gates HITL; Gate 4 pendiente, binarios fuera del repo por hodl |
 
 Métodos: SHL/Kaizen (self-healing loop: probar → defecto → corregir →
 re-probar, anotado por pasada), consejos GAN canónicos, ETL
@@ -55,13 +55,18 @@ personales. La decisión de visibilidad (público vs privado vs showcase
 saneado) es de Chris y queda documentada como actionable, no resuelta en
 silencio.
 
-## Estado al 23 dic 2026
+## Estado al 24 dic 2026
 
 Sin «bien y completo» del operador: gate vigente su tap/veredicto en pantalla.
 Builds website/ops sin publicar ni sincronizar (enlace compartido en versión
-anterior). Showcase `site/` listo para GitHub Pages; autodeploy bloqueado
-por permiso Workflows de la GitHub App y fotos binarias fuera del conector:
-ver `docs/07-pages-autodeploy/`. Safari/WebKit real sin probar. Detalle:
-`historia/CHECKPOINT-2026-12-23-1108.md`, cronología en
+anterior). Rondas P-68b→P-88b reflejadas en este checkpoint: reversibilidad/
+Deshacer, accesibilidad website y ops (foco, aria, skip-link, tablas,
+Label in Name, Language of Parts) y validación/cálculo (CP, cuentas SaaS,
+búsqueda numérica, LTV prorrateado), todo probado en headless local, que no
+sustituye su pantalla; Safari/WebKit real y lector real sin probar. Showcase
+`site/` listo para GitHub Pages; autodeploy bloqueado por permiso Workflows
+de la GitHub App y fotos binarias fuera del conector (push ≠ deploy, Pages
+sin confirmar vivo): ver `docs/07-pages-autodeploy/`. Detalle:
+`historia/CHECKPOINT-2026-12-24-0745.md`, cronología en
 `historia/CRONOLOGIA.md`, índice completo en `INDEX.md`, convenciones en
 `CONTRIBUTING.md`.

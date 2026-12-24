@@ -1,12 +1,12 @@
 # INDEX — repo PDS
 
-Regenerado 23 dic 2026 11:12 CST (corte P-68a + tanda Pages). Bytes y SHA-256 por archivo. Workflow Pages local aún no en remoto (403 permiso Workflows), excluido de este índice.
+Regenerado 24 dic 2026 07:45 CST (corte P-88b). Bytes y SHA-256 por archivo. Excluidos de este índice (nunca subidos al remoto): `.github/workflows/pages.yml` (403 permiso Workflows) y `docs/07-pages-autodeploy/fotos-curadas.zip.b64.part00-03.txt`.
 
 | Archivo | Bytes | SHA-256 |
 |---|---|---|
 | .gitignore | 298 | aa5133b3c355f358 |
 | CONTRIBUTING.md | 2194 | b9c4b7183e2c54e6 |
-| README.md | 4057 | 659326fb99372618 |
+| README.md | 4492 | 88881352b74bf577 |
 | capturas-sitio-original/categoria.html | 25426 | 7b93eeecba2ecc56 |
 | capturas-sitio-original/contacto.html | 28522 | 322c4d56091b66c7 |
 | capturas-sitio-original/home.html | 28595 | adf1eb67334b6569 |
@@ -42,7 +42,7 @@ Regenerado 23 dic 2026 11:12 CST (corte P-68a + tanda Pages). Bytes y SHA-256 po
 | docs/04-etl-2027-osint/etl-2027-morelos-b2b.md | 4384 | 42cc2ef5d4e59557 |
 | docs/04-etl-2027-osint/etl-osint-31-fuentes.md | 5741 | f651fbe83bc6a0b8 |
 | docs/05-kaizen-shl-devlog/devlog.md | 69718 | 8b1c7861fa0772af |
-| docs/05-kaizen-shl-devlog/kaizen-p-21dic.md | 415417 | 77c81fdf5d8c313b |
+| docs/05-kaizen-shl-devlog/kaizen-p-21dic.md | 619249 | e329f538cb16012f |
 | docs/06-videopitch/00-formulacion-videopitch-3min-v1.md | 26899 | e39b9c1afb87eb69 |
 | docs/06-videopitch/01-base-de-hechos-gate1.md | 1000 | 1a6d6ff56ccc866c |
 | docs/06-videopitch/02-guion-beats-camara-gate1-v2.md | 16400 | 946135e6450a67ec |
@@ -63,6 +63,7 @@ Regenerado 23 dic 2026 11:12 CST (corte P-68a + tanda Pages). Bytes y SHA-256 po
 | historia/CHECKPOINT-2026-12-22-2004.md | 1520 | fb5d83161148fa0d |
 | historia/CHECKPOINT-2026-12-23-0555.md | 2227 | 1b3983104824a6eb |
 | historia/CHECKPOINT-2026-12-23-1108.md | 3036 | 3a3f545d6dc91c92 |
+| historia/CHECKPOINT-2026-12-24-0745.md | 6391 | 4ad9b3ff171053b9 |
 | historia/CRONOLOGIA.md | 7680 | c52ce4a752fed175 |
 | historia/DECISIONES-Y-GATES.md | 3301 | 9423c1cc46c31fb7 |
 | historia/INSIGHTS-Y-ACTIONABLES.md | 34950 | cb47feaaff4d2d0f |
@@ -70,6 +71,6 @@ Regenerado 23 dic 2026 11:12 CST (corte P-68a + tanda Pages). Bytes y SHA-256 po
 | historia/LOGS-REFS-Y-GAP-REPO.md | 4477 | 92d43de194f9bfab |
 | historia/RECAP-MAX-VERBOSE-2026-12-21-2346.md | 9414 | 6214c092c7ca3a14 |
 | historia/REFS-LINKS.md | 24360 | fd72e3102f797f5e |
-| historia/TANDAS-SHL-KAIZEN.md | 15911 | 347b7a3ad063b675 |
+| historia/TANDAS-SHL-KAIZEN.md | 19180 | ab06883643ffcc93 |
 | site/index.html | 7318 | b9599f2ab10d2206 |
 | INDEX.md | (este archivo) | — |
