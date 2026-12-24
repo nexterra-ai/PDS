@@ -224,3 +224,59 @@ está confirmado activo hasta que el workflow entre y corra verde.
 Alcance intacto: Pages serviría el showcase, no la fuente del
 website cliente (anti-REA) ni sincroniza el enlace de Muse; hodl
 audio/video; sin «bien y completo», gate tap de Chris.
+
+## Actualización 24 dic 2026 07:45 CST — checkpoint P-68b→P-88b
+
+Literal de Chris: «Checkpoint para ir documentando al repo ya sabes con
+nivel de Sr fullstack dev con top prácticas y estándares de coding e
+ingeniería por rondas».
+
+Tanda 1 de 3 atómicas: Kaizen completo 101→142 filas (41 filas nuevas
+P-68b→P-88b, 23 dic ~11:22 CST → 24 dic ~07:22 CST, website/ops
+alternadas cada ~30 min) + esta sección en TANDAS. Diff solo suma:
+prefijo de 415,417 B idéntico byte a byte al Kaizen remoto corte P-68a,
+ninguna fila resumida, renumerada ni reescrita. Cada fila conserva
+literal/entendido/builder/hecho/verificado/falló/aprendido.
+
+Bloques de rondas (detalle por fila en el Kaizen):
+- Reversibilidad/Deshacer y no perder trabajo: P-68b transform ETL pisa
+  corrida buena, P-69a cotizador conserva al navegar, P-69b aplicar
+  inventario pisa anterior, P-70a combo perfil anuncia, P-70b load gold
+  al registro, P-71b preparar extract pisa pegado, P-72b mensaje
+  caducado limpio.
+- Accesibilidad website: P-71a 7Q foco/anuncio/aria-pressed, P-72a menús
+  header no traslapados/aria, P-73a comboboxes ClaudIA aria-selected,
+  P-74a drawer comanda dialog/modal, P-75a menús disclosure sin
+  role=menu, P-76a títulos mega menú sin h6, P-77a skip-link, P-78a
+  aria-current exacto, P-79a miga aria-current/separadores, P-80a
+  selector idioma teclado roving, P-81a cotizador
+  aria-invalid/describedby, P-82a tablas scope/caption, P-83a tabla
+  lista scope/caption, P-84a Label in Name, P-85a Language of Parts,
+  P-86a foco al reiniciar 7Q.
+- Accesibilidad/corrección ops: P-73b toggle Pegar CSV aria, P-74b grafo
+  role=group, P-75b tablas scope/caption, P-76b tablas Top thead,
+  P-77b skip-link, P-78b título por pestaña, P-79b buscadores
+  type=search, P-80b required aria-invalid/describedby, P-81b filtros
+  kanban aria-pressed sin robar navegación, P-82b funnel barras por
+  conteo con monto 0, P-83b Space en nodos grafo, P-84b contador
+  ref/link CRM tras re-render, P-85b foco tras Deshacer calculadoras,
+  P-86b foco en saltos entre pestañas.
+- Validación/cálculo: P-87a CP que empieza en 00 rechazado en cotizador
+  y ClaudIA, P-87b cuentas SaaS fraccionarias truncadas con aviso,
+  P-88a falso positivo de búsqueda «10 x 20» por substring numérico,
+  P-88b LTV prorratea año parcial en vez de redondear hacia arriba.
+
+Evidencia: cada ronda probada antes→después en Chromium headless local
+(sondas probe-pXX en el workspace del operador, fuera del repo);
+headless ≠ pantalla/teléfono de Chris. Builds website/ops sin publicar
+ni sincronizar; enlace público compartido sigue en versión anterior;
+sin «bien y completo», gate el tap de Chris; Safari/WebKit real y
+lector de pantalla real sin probar. Residuales sin cambio: P-51b
+dir-count global con filtro activo, P-50b lead=0/ue-msg, P-48b signo
+menos cosmético, self_url_share website intacto por orden de no tocar
+compartir, «1 meses» cosmético en ops. Sin binarios (hodl audio/video;
+fotos fuera del conector, base64 descartado por Chris «Mucho
+desmadre»), sin fuente de artefactos web (anti-REA), sin secretos ni
+datos personales nuevos. Push ≠ deploy: GitHub Pages sigue sin
+confirmar vivo (Ruta A/B pendiente de Chris, ver
+docs/07-pages-autodeploy/).
