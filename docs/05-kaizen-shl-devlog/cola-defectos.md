@@ -260,3 +260,8 @@ Tanda ventana 2 h (>2 h desde P-95 14:06, ≥3 firmes por superficie): 7/7 líne
 - [x] P2 website búsqueda: typos bibero→vivero (bolsa de bibero 0→64), sonbra→sombra (0→14), macetta/bolsaz/rafya/cubetta 0→21/72/6/4; color sin ficha bolsa/maceta blanca/verde/roja/azul/amarilla/gris/cafe/rosa/morada/naranja 0→72/21 (bolsa negra=65/maceta negra=2 estrechos intactos), espejo tienda/ClaudIA.
 - Limpio: ops sin overflow/errores/targets <24 px; regresión rutas idéntica a salida guardada; 193 consultas probe final: 72 mejoras, 121 iguales, 0 regresiones. Ceros honestos/descartados: envio gratis/recoger en tienda/meses sin intereses/donde estan/ubicacion/precio de mayoreo/mayoreo/apartame/ecologica/estilo/uso rudo/roja solos (solo intención), lona/toldo/delivery/shipping/wholesale/bulk/aceptan tarjeta/factura solos, macetas que sean grandes (intersección vacía).
 - Restante: 2 gates (WhatsApp único 777 422 78 93 vs 777 180 2740; ops datos fuente truncados 110c) + 1 diseño (pair-binding). P-124→P-130 locales sin sincronizar al space (P-123 sincronizó hasta P-122); tap Chris + Safari/WebKit pendientes.
+
+## P-131 — sincronización al space + GitHub (27 dic 2026 07:50 CST, orden de Chris)
+- [x] Space website reconstruido a corte P-130 (P-124→P-130, probe móvil 51 consultas 0 fallas, salvedad P-126 0/0/6 tal cual); enlace público sin publicar; ops sin tocar.
+- [x] GitHub `nexterra-ai/PDS` main: `d45eede` Kaizen 152→186 + cola, `a8f86af` 113 sondas P-96→P-130, `73e6f85` checkpoint 27 dic. Push ≠ deploy.
+- Restante: 2 gates (WhatsApp único 777 422 78 93 vs 777 180 2740; ops datos fuente truncados 110c) + 1 diseño (pair-binding). Cola de código en 0. Tap Chris + Safari/WebKit + lector pendientes; sin «bien y completo».
