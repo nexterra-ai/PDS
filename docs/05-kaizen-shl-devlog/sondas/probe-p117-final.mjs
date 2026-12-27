@@ -1,0 +1,12 @@
+// P-117 verificacion: URL por env P117_URL (copia o superficie), regresion incluida.
+import { launch } from './probe-cdp.mjs';
+const W=process.env.P117_URL||'file:///home/hatch/workspace/ts-spaces/polietilenos-del-sur-website/index.html';
+let s=await launch(W);
+try{
+ const qs=['cuanto cuesta una cubeta','precio de la malla sombra','venden rafia','cuanto vale una cubeta','quiero cotizar bolsa','comprar maceta','mas grande','muy chica','mas','precio','cuanto','cotizacion','vende','sembrado','germinado','trasplantado','fertilizado','abonado','podado','cosechado','empacado','embalado','estibado','tierra preparada','tierra abonada','tierra para maceta','arbol','arboles','para arboles','bolsa para arbol','plantin','plantines','chapin','chapines','plantula','bolsanegra','macetanegra','bolsablanca','cubetablanca','botenegro','bolsa negra','maceta negra','bolsavivero','mallasombra','macetacuadrada','regado','trapeado','acolchado','sin tapa','barato','galvanizado','cuarto de pulgada','9,5','regando','round','germination','litros','19 litros','500 gramos','ten kilograms','anti uv','pz','presentacion','inch','ldpe','barro','white','red','plastic bag','green grass','black','watering can','greenhouse','maya','clavo','casa','pallet','saran','abono','2000 ml','noventa por ciento','ochenta por ciento','bolsa10x20','medio','semilla','saco','una bolsa','tierra','macetero','malla sombra 90%','calibre 500','xyzabc123','bolsa','malla sombra','por pieza','bolsa blanca','comprar','cuernavaca','de la','en','quiero una cubeta','tienen bolsas'];
+ for(const q of qs){await s.ev(`location.hash='#/tienda?q='+encodeURIComponent(${JSON.stringify(q)})`);await s.sleep(110);
+  console.log(JSON.stringify(q),JSON.stringify(await s.ev(`document.querySelector('.resultcount')?.innerText?.split('·')[0].trim()`)));}
+ await s.ev(`location.hash='#/'`);await s.sleep(400);
+ console.log('claudia',JSON.stringify(await s.ev(`(()=>{const f=window.ClaudIA?.search; if(!f)return 'sin ClaudIA'; const r=q=>f(q,8).map(x=>x.n?.code||x.n?.id||x.n?.name); return Object.fromEntries(['cuanto cuesta una cubeta','precio de la malla sombra','venden rafia','sembrado','tierra preparada','arboles','bolsanegra','9,5','regando'].map(q=>[q,r(q).slice(0,3)]))})()`)));
+ console.log('estado',JSON.stringify(await s.ev(`({ox:document.documentElement.scrollWidth-innerWidth,err:window.__errors,opened:window.__opened})`)));
+}finally{s.close();}

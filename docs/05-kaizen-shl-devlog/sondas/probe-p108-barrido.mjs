@@ -1,0 +1,19 @@
+// P-108 barrido (25 dic 2026 15:06 CST gate, pending=0, elapsed 7200s):
+// angulo nuevo: vocabulario EN B2B + riego/herramienta/almacen/seguridad MX no probado.
+import { launch } from './probe-cdp.mjs';
+const W='file:///home/hatch/workspace/ts-spaces/polietilenos-del-sur-website/index.html';
+const O='file:///home/hatch/workspace/ts-spaces/polietilenos-del-sur-crm-erp-unit-economics-saas-ops/index.html';
+const cnt=`document.querySelector('.resultcount')?.innerText?.split('·')[0].trim()`;
+let s=await launch(W);
+try{
+  const qs=['greenhouse','shade cloth','grow bag','pot','tray','tape','box','bag','bucket','hose','drip','sprinkler','fertilizer','soil','seed','nursery','plastic','mesh','net','roll','strap','wrap','manguera','gotero','goteo','aspersion','microaspersion','filtro','timer','programador','solenoide','electrovalvula','tutor','estaca','alambre','varilla','poste','clip','pinza','azadon','machete','coa','podadora','sopladora','motosierra','motobomba','cisterna','rotoplas','contenedor','ibc','jicara','palangana','tina','recogedor','escoba','cepillo','estropajo','cubrebocas','mascarilla','botas','impermeable','lentes','faja','arnes','escalera','carretilla','transpaleta','montacargas','anaquel','estanteria','selladora','engrapadora','etiquetadora','etiqueta','letrero','extintor','botiquin','lampara','foco','reflector','compresor','taladro','esmeril','soldadora','bateria','regar','podar','sembrar','cosechar','empacar','sellar','almacenar','bolsa','malla','maceta','xyzabc123'];
+  for(const q of qs){
+    await s.ev(`location.hash='#/tienda?q='+encodeURIComponent(${JSON.stringify(q)})`);await s.sleep(110);
+    console.log('search',JSON.stringify(q),JSON.stringify(await s.ev(cnt)));}
+  console.log('menciones',JSON.stringify(await s.ev(`(()=>{const T=PRODUCTS.map(p=>[p.code,p.n,p.med,p.unidad,p.d,p.cat].join(' ').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,''));const c=w=>T.filter(t=>t.includes(w)).length;const words=['greenhouse','shade','grow','pot','tray','tape','box','bag','bucket','hose','drip','sprinkler','fertilizer','soil','seed','nursery','plastic','mesh','net','roll','strap','wrap','manguera','gotero','goteo','aspersion','filtro','timer','programador','solenoide','tutor','estaca','alambre','varilla','poste','clip','pinza','azadon','machete','podadora','sopladora','motosierra','motobomba','cisterna','rotoplas','contenedor','jicara','palangana','recogedor','escoba','cepillo','estropajo','cubrebocas','mascarilla','bota','impermeable','lente','faja','arnes','escalera','carretilla','transpaleta','montacargas','anaquel','estanteria','selladora','engrapadora','etiqueta','letrero','extintor','botiquin','lampara','foco','reflector','compresor','taladro','esmeril','soldadora','bateria','invernadero','vivero','charola','cinta','caja','cubeta','riego','aspersor','fertilizante','sustrato','germinacion','plastico','malla','rollo','fleje','emplaye'];return Object.fromEntries(words.map(w=>[w,c(w)]))})()`)));
+  console.log('nombres',JSON.stringify(await s.ev(`(()=>{const T=PRODUCTS.map(p=>({code:p.code,n:p.n,t:[p.code,p.n,p.d,p.cat].join(' ').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}));const f=w=>T.filter(x=>x.t.includes(w)).slice(0,4).map(x=>x.code+':'+x.n);return Object.fromEntries(['manguera','gotero','goteo','filtro','tutor','alambre','clip','escoba','selladora','etiqueta','invernadero','vivero','riego','aspersor'].map(w=>[w,f(w)]))})()`)));
+}finally{s.close();}
+s=await launch(O);
+try{
+  console.log('ops',JSON.stringify(await s.ev(`({ox:document.documentElement.scrollWidth-innerWidth,err:window.__errors,opened:window.__opened,small:[...document.querySelectorAll('a,button,input,select')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height>0&&e.getBoundingClientRect().height<24).length})`)));
+}finally{s.close();}

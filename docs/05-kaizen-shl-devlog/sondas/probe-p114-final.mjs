@@ -1,0 +1,12 @@
+// P-114 verificacion: URL por env P114_URL (copia o superficie), regresion incluida.
+import { launch } from './probe-cdp.mjs';
+const W=process.env.P114_URL||'file:///home/hatch/workspace/ts-spaces/polietilenos-del-sur-website/index.html';
+let s=await launch(W);
+try{
+ const qs=['ten kilograms','five hundred grams','nineteen liters','twenty liters','one liter','two hundred grams','quarter inch','centimeter','centimeters','25 centimeters','100 meters','16 millimeters','millimeter','anti uv','anti-uv','anti insectos','antiinsecto','insect net','recycled','trapear','embalar','estibar','pz','pza','pzas','uds','presentacion','cantidad','minima','perforacion','capacidad','medida','pieza','uv','mosquitero','reciclado','trapeador','empaque','tarima','10 kg','500 g','19 litros','20 litros','1 litro','25 cm','100 m','16 mm','ten','square meter','compostable','waterproof','polypropylene','polipropileno','plantar','fumigar','inch','half inch','90 percent','ninety percent','ldpe','hdpe','bolsa para planta','barro','barreta','precio','cotiza','catalogo','white','clear','green','red','polyethylene','plastic bag','plant pot','basket','wheelbarrow','trash can','bolsa de siembra','green grass','black','watering can','potting soil','sprayer','tape','shade net','greenhouse','grow bag','bag','bags','hose','seed','mesh','maya','bolsita','casa sombra','clavo','clave','casa','mechudo','pallet','film','saran','abono','2000 ml','noventa por ciento','ochenta por ciento','bolsa10x20','medio','semilla','saco','una bolsa','tierra','macetero','malla sombra 90%','calibre 500','xyzabc123','kilo','bolsa','malla sombra','por pieza','por kilo'];
+ for(const q of qs){await s.ev(`location.hash='#/tienda?q='+encodeURIComponent(${JSON.stringify(q)})`);await s.sleep(110);
+  console.log(JSON.stringify(q),JSON.stringify(await s.ev(`document.querySelector('.resultcount')?.innerText?.split('·')[0].trim()`)));}
+ await s.ev(`location.hash='#/'`);await s.sleep(400);
+ console.log('claudia',JSON.stringify(await s.ev(`(()=>{const f=window.ClaudIA?.search; if(!f)return 'sin ClaudIA'; const r=q=>f(q,8).map(x=>x.n?.code||x.n?.id||x.n?.name); return Object.fromEntries(['ten kilograms','anti uv','insect net','recycled','trapear','pz','presentacion','cantidad','perforacion','25 centimeters','inch','precio','barro','white'].map(q=>[q,r(q).slice(0,3)]))})()`)));
+ console.log('estado',JSON.stringify(await s.ev(`({ox:document.documentElement.scrollWidth-innerWidth,err:window.__errors,opened:window.__opened})`)));
+}finally{s.close();}

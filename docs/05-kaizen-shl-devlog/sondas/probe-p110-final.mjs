@@ -1,0 +1,12 @@
+// P-110 verificacion: URL por env P110_URL (copia o superficie), regresion incluida.
+import { launch } from './probe-cdp.mjs';
+const W=process.env.P110_URL||'file:///home/hatch/workspace/ts-spaces/polietilenos-del-sur-website/index.html';
+let s=await launch(W);
+try{
+ const qs=['watering can','potting soil','coco coir','tierra de hoja','tierra negra','costal de rafia','saco de rafia','sprayer','broom','mop','dustpan','netting','hydroponic','hydroponics','container','containers','connector','pipe','emitter','dripper','tape','plastic','black','black plastic','agrolita','banquito','hidroponico','hidroponica','riego hidroponico','regadera','sustrato','coco','costal','aspersor','escoba','trapeador','recogedor','malla','hidroponia','contenedor','conector','tubo','gotero','cinta','plastico','negro','plastico negro','perlita','banco','shade net','pallet wrap','garbage bag','greenhouse film','irrigation','trasplantar','fertilizar','acolchar','cajon','greenhouse','shade cloth','grow bag','tray','bag','hose','seed','mesh','cubrebocas','palet','bandeja','maya','bolsita','casa sombra','clavo','clave','casa','mechudo','pallet','film','saran','abono','bolsa vivero','500 g','2000 ml','noventa por ciento','ochenta por ciento','bolsa10x20','medio','medida','semilla','saco','una bolsa','tierra','macetero','malla sombra 90%','calibre 500','xyzabc123','ground cover','weed barrier','landscape fabric','twine','jug','bottle','mister','fogger','tubing','enraizador','fungicida','carpa','jarra'];
+ for(const q of qs){await s.ev(`location.hash='#/tienda?q='+encodeURIComponent(${JSON.stringify(q)})`);await s.sleep(110);
+  console.log(JSON.stringify(q),JSON.stringify(await s.ev(`document.querySelector('.resultcount')?.innerText?.split('·')[0].trim()`)));}
+ await s.ev(`location.hash='#/'`);await s.sleep(400);
+ console.log('claudia',JSON.stringify(await s.ev(`(()=>{const f=window.ClaudIA?.search; if(!f)return 'sin ClaudIA'; const r=q=>f(q,8).map(x=>x.n?.code||x.n?.id||x.n?.name); return Object.fromEntries(['watering can','potting soil','coco coir','tierra de hoja','costal de rafia','sprayer','broom','mop','netting','hydroponics','container','connector','pipe','dripper','tape','agrolita'].map(q=>[q,r(q).slice(0,3)]))})()`)));
+ console.log('estado',JSON.stringify(await s.ev(`({ox:document.documentElement.scrollWidth-innerWidth,err:window.__errors,opened:window.__opened})`)));
+}finally{s.close();}
