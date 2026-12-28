@@ -1,0 +1,20 @@
+// P-137 verificacion: URL por env P137_URL (copia o superficie), regresion incluida.
+import { launch } from './probe-cdp.mjs';
+const W=process.env.P137_URL||'file:///home/hatch/workspace/ts-spaces/polietilenos-del-sur-website/index.html';
+let s=await launch(W);
+try{
+ const qs=[
+ // formal correo
+ 'por medio de la presente solicito bolsas','por medio de la presente bolsas','por medio','de antemano gracias busco bolsas','gracias de antemano bolsas','gracias de antemano macetas','antemano','gracias','sin mas por el momento bolsas','sin mas','atentamente bolsas','atentamente','estimados busco bolsas','estimado equipo bolsas','estimados','equipo','me podrias decir el precio de las bolsas','me puedes decir precio de bolsas','me podrias decir bolsas','podrias','decir','sabes si tienen bolsas','sabes','disculpe tienen bolsas','en espera de su respuesta bolsas','quedo en espera bolsas','espera','respuesta',
+ // EN quote / how much for / price for / cost of / are available
+ 'please quote bags','send me a quote for bags','quote for bags','price quote bags','request a quote for pots','get a quote bags','can you quote bags','could you send me prices for bags','quote','how much for bags','how much for pots','price for bags','price for pots','price','for','cost of bags','cost of pots','cost','are bags available','are pots available','bags available','available',
+ // destino hierbas/frutales, malla coche, sinonimos
+ 'macetas para hierbabuena','macetas para menta','macetas para albahaca','macetas para cilantro','macetas para fresas','sustrato para fresas','sustrato para menta','fertilizante para limon','fertilizante para mango','fertilizante para fresas','bolsas para papaya','bolsas para mango','bolsas para limon','menta','fresas','limon','mango','papaya','malla para coche','malla sombra para auto','malla para camioneta','sombra para coche','coche','auto','camioneta','pulverizador','atomizador','aspersor','manguera de jardin','manguera','contenedor de basura','contenedor','basura','caja de almacenamiento','almacenamiento','escoba de plastico','escoba','bote para basura','bote','costal de polipropileno','polipropileno','guantes de jardin','guantes','tijeras para podar','tarima de plastico','bolsa de polietileno',
+ // regresion P-136 y anteriores
+ 'costo de bolsas','cual es el costo de las bolsas','costo','donde puedo conseguir macetas','tienen a la venta bolsas','a la venta','agradecere informacion de bolsas','quedo atento bolsas','saludos cordiales busco bolsas','presupuestame bolsas','how much do bags cost','what is the price of bags','i want to buy bags','i am looking for bags','need bags','macetas para tomates','sustrato para hortalizas','hortalizas','malla para azotea','pala de jardin','bolsas para basura organica','me podrian cotizar bolsas','estoy interesado en bolsas','do you carry bags','bags online','macetas para hierbas','hierbas','solicito cotizacion de bolsas','bolsas por kilo','nursery supplies','media sombra','musgo','growbag','bolsas con envio','10 bolsas','noventa por ciento','por pieza','19 litros','500 gramos','clavo','casa','calibre quinientos bolsas','bolsa','maceta','rafia','caja','cubeta','xyzabc123','de la','en'];
+ for(const q of qs){await s.ev(`location.hash='#/tienda?q='+encodeURIComponent(${JSON.stringify(q)})`);await s.sleep(90);
+  console.log(JSON.stringify(q),JSON.stringify(await s.ev(`document.querySelector('.resultcount')?.innerText?.split('·')[0].trim()`)));}
+ await s.ev(`location.hash='#/'`);await s.sleep(400);
+ console.log('claudia',JSON.stringify(await s.ev(`(()=>{const f=window.ClaudIA?.search; if(!f)return 'sin ClaudIA'; const r=q=>f(q,8).map(x=>x.n?.code||x.n?.id||x.n?.name); return Object.fromEntries(['please quote bags','macetas para menta','malla para coche','pulverizador','contenedor de basura'].map(q=>[q,r(q).slice(0,3)]))})()`)));
+ console.log('estado',JSON.stringify(await s.ev(`({ox:document.documentElement.scrollWidth-innerWidth,err:window.__errors,opened:window.__opened})`)));
+}finally{s.close();}
