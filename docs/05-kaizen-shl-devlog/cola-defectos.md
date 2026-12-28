@@ -357,3 +357,8 @@ Tanda ventana 2 h (>2 h desde P-95 14:06, ≥3 firmes por superficie): 7/7 líne
 - [x] B2B formal/atención/venta en línea/condiciones/calidad + bolsas 0→72; destino cultivos nuevos 0→21/43/41/72; sinónimos con ancla camiseta/manguera plana/filtro disco/tutoreo/zigzag/gotero/granulado/autorriego.
 - Limpio: probe 244 consultas, 134 mejoras, 110 iguales, 0 regresiones, copia=fuente. Ceros honestos sin ancla/solos.
 - Restante: 2 gates (WhatsApp único 777 422 78 93 vs 777 180 2740; ops datos fuente truncados 110c) + 1 diseño (pair-binding). Cola de código en 0. P-132→P-143 locales sin sincronizar al space/GH al anotar; tap Chris + Safari/WebKit pendientes.
+
+## Sincronización 28 dic 2026 09:07 CST — P-132→P-143 space + GitHub (orden de Chris; corte real P-143)
+- [x] Space website reconstruido a corte P-143; enlace público sin publicar; ops sin tocar.
+- [x] GitHub `nexterra-ai/PDS` main: `e16be14` Kaizen 187→199 + cola, `d853648` 34 sondas P-132→P-143, `e1db52c` checkpoint 28 dic. Push ≠ deploy.
+- Restante: 2 gates (WhatsApp único 777 422 78 93 vs 777 180 2740; ops datos fuente truncados 110c) + 1 diseño (pair-binding). Cola de código en 0. Tap Chris + Safari/WebKit + lector pendientes; sin «bien y completo». P-144 en curso local al sincronizar.
