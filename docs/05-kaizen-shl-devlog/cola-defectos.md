@@ -403,3 +403,8 @@ Tanda ventana 2 h (>2 h desde P-95 14:06, ≥3 firmes por superficie): 7/7 líne
 - [x] P2 website búsqueda: charola para esquejes 0→16, seed starter/seed starting/germination kit 0→20; maceta para cocina/pasillo y succulent/herb pots 0→21, espejo tienda/ClaudIA.
 - Limpio: ops sin overflow/errores/targets <24 px; 106 consultas probe antes/copia/fuente (fuente=copia idéntica): 53 mejoras, 53 iguales, 0 regresiones. Ceros honestos: solos rfq/licitacion/dulces/fiesta/cancha/arena/cemento; estrechos granel=1, kilo=71, bolsas por kilo=67, charola plantulas=1/semilleros=16, malla estacionamiento=14/proteccion=2, maceta ventana=1 intactos.
 - Restante: 2 gates (WhatsApp único 777 422 78 93 vs 777 180 2740; ops datos fuente truncados 110c) + 1 diseño (pair-binding). P-144+P-145+P-146+P-147 locales sin sincronizar al space (P-132→P-143 sincronizados 28 dic 09:07 CST por orden de Chris); tap Chris + Safari/WebKit pendientes.
+
+## Sincronización 28 dic 2026 17:00 CST — P-144→P-147 space + GitHub (orden de Chris)
+- [x] Space website reconstruido a corte P-147 (+2 formas pelonas de cobertura corregidas en la verificación: toda la republica bolsas=72, nationwide bags=72); enlace público sin publicar; ops sin tocar.
+- [x] GitHub `nexterra-ai/PDS` main: `783da50` Kaizen 199→204 + cola, `c2ca357` 8 sondas P-144→P-147, `3f435d7` checkpoint 28 dic 17:00. Push ≠ deploy.
+- Restante: 2 gates (WhatsApp único 777 422 78 93 vs 777 180 2740; ops datos fuente truncados 110c) + 1 diseño (pair-binding). Cola de código en 0. Tap Chris + Safari/WebKit + lector pendientes; sin «bien y completo».
